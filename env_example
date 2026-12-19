@@ -1,0 +1,5 @@
+# Sólo para pruebas opcionales con LangSmith, usando casos sintéticos.
+# Define las variables en tu terminal, nunca copies claves a este archivo.
+LANGSMITH_TRACING=false
+LANGSMITH_PROJECT=yeshiva-u4-sintetico
+LANGSMITH_API_KEY=
